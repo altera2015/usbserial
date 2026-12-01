@@ -1,3 +1,8 @@
+## Unreleased
+* Android: Update Gradle to 9.5.0
+* Android: Update Kotlin to 2.4.20
+* Android: Update Gradle plugin to 9.3.1
+
 ## 0.6.0
 * Android: confirmed and documented 16 KB memory page size support (#130).
 * Android: switched the USB serial drivers from felHR85/UsbSerial 6.1.0 to

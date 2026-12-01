@@ -36,7 +36,3 @@ dependencies {
     // This is that library's only runtime dependency.
     implementation 'androidx.annotation:annotation:1.10.0'
 }
-
-tasks.withType(JavaCompile).configureEach {
-    options.compilerArgs << "-Xlint:unchecked" << "-Xlint:deprecation"
-}
